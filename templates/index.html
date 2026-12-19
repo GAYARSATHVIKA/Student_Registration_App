@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eaf2f8;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            width: 350px;
+            margin: 50px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input, select, button {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background: #2874a6;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form action="/register" method="POST">
+
+        <input type="text" name="name"
+        placeholder="Student Name" required>
+
+        <input type="email" name="email"
+        placeholder="Email Address" required>
+
+        <input type="tel" name="phone"
+        placeholder="Phone Number" required>
+
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="B.Tech">B.Tech</option>
+            <option value="B.Sc">B.Sc</option>
+            <option value="B.Com">B.Com</option>
+            <option value="MBA">MBA</option>
+        </select>
+
+        <button type="submit">Register</button>
+
+    </form>
+</div>
+
+</body>
+</html>
